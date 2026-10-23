@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: df8ae4b30ceb3844eb6c03128c467b0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8851325020017131420
+    second: Bedroom Asset Pack 001_0
+  - first:
+      213: 7344915684708356872
+    second: Bedroom Asset Pack 001_1
+  - first:
+      213: 2826375198340163489
+    second: Bedroom Asset Pack 001_2
+  - first:
+      213: 8844670444696952063
+    second: Bedroom Asset Pack 001_3
+  - first:
+      213: 5313918245053274685
+    second: Bedroom Asset Pack 001_4
+  - first:
+      213: 6040509716129853763
+    second: Bedroom Asset Pack 001_5
+  - first:
+      213: -689591199197123073
+    second: Bedroom Asset Pack 001_6
+  - first:
+      213: 8560377880043805566
+    second: Bedroom Asset Pack 001_7
+  - first:
+      213: 5730869177642071738
+    second: Bedroom Asset Pack 001_8
+  - first:
+      213: 1673781944496596955
+    second: Bedroom Asset Pack 001_9
+  - first:
+      213: -3627856055812674281
+    second: Bedroom Asset Pack 001_10
+  - first:
+      213: -1140957483149339286
+    second: Bedroom Asset Pack 001_11
+  - first:
+      213: 9044848469439476801
+    second: Bedroom Asset Pack 001_12
+  - first:
+      213: 2674036699512082261
+    second: Bedroom Asset Pack 001_13
+  - first:
+      213: 8670390525174581776
+    second: Bedroom Asset Pack 001_14
+  - first:
+      213: -6210650906293496722
+    second: Bedroom Asset Pack 001_15
+  - first:
+      213: -533094666990039417
+    second: Bedroom Asset Pack 001_16
+  - first:
+      213: -8809846218917802804
+    second: Bedroom Asset Pack 001_17
+  - first:
+      213: -5081438387691684232
+    second: Bedroom Asset Pack 001_18
+  - first:
+      213: -5782187735025902040
+    second: Bedroom Asset Pack 001_19
+  - first:
+      213: 1353074744336405767
+    second: Bedroom Asset Pack 001_20
+  - first:
+      213: -2192044390428628104
+    second: Bedroom Asset Pack 001_21
+  - first:
+      213: -6429747555875395231
+    second: Bedroom Asset Pack 001_22
+  - first:
+      213: -8781038109538615164
+    second: Bedroom Asset Pack 001_23
+  - first:
+      213: 9119257769807975919
+    second: Bedroom Asset Pack 001_24
+  - first:
+      213: -9062851087099071839
+    second: Bedroom Asset Pack 001_25
+  - first:
+      213: -3821761957541812224
+    second: Bedroom Asset Pack 001_26
+  - first:
+      213: 316263596727645901
+    second: Bedroom Asset Pack 001_27
+  - first:
+      213: -1561733729034042009
+    second: Bedroom Asset Pack 001_28
+  - first:
+      213: 2064715304930895542
+    second: Bedroom Asset Pack 001_29
+  - first:
+      213: 3343075008841125787
+    second: Bedroom Asset Pack 001_30
+  - first:
+      213: -4761727205916253319
+    second: Bedroom Asset Pack 001_31
+  - first:
+      213: -9157173883844690846
+    second: Bedroom Asset Pack 001_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 175
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 64, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4600a566ac6c92580800000000000000
+      internalID: -8851325020017131420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_1
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 144
+        width: 30
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8039c3476e16ee560800000000000000
+      internalID: 7344915684708356872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_2
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 189
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a72a03a44d493720800000000000000
+      internalID: 2826375198340163489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_3
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 96
+        width: 14
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcde8b88e49eba70800000000000000
+      internalID: 8844670444696952063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_4
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 125
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a1ed15d74deb940800000000000000
+      internalID: 5313918245053274685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 81
+        width: 64
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3413734359334d350800000000000000
+      internalID: 6040509716129853763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_6
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 84
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdae9b35741e66f0800000000000000
+      internalID: -689591199197123073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_7
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 80
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b5f1bb3529cc670800000000000000
+      internalID: 8560377880043805566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_8
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 80
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab637935723288f40800000000000000
+      internalID: 5730869177642071738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_9
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 64
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 33, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7ae297fc77a3710800000000000000
+      internalID: 1673781944496596955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_10
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 80
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d2901732447adc0800000000000000
+      internalID: -3627856055812674281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_11
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 56
+        width: 45
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a655f01d6318a20f0800000000000000
+      internalID: -1140957483149339286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 35
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144fc24e2c1c58d70800000000000000
+      internalID: 9044848469439476801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_13
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f86c6e5361c1520800000000000000
+      internalID: 2674036699512082261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_14
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 64
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a81f4be3a635870800000000000000
+      internalID: 8670390525174581776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_15
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 64
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e641b6af7e55fc9a0800000000000000
+      internalID: -6210650906293496722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_16
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 64
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e476e89311a98f0800000000000000
+      internalID: -533094666990039417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_17
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 33
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc069b5a832db580800000000000000
+      internalID: -8809846218917802804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 49
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e7a9185ba1b79b0800000000000000
+      internalID: -5081438387691684232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_19
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 48
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e192de3ea81cfa0800000000000000
+      internalID: -5782187735025902040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_20
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 52
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70559b2af4617c210800000000000000
+      internalID: 1353074744336405767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_21
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 50
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b2d98ad3b4491e0800000000000000
+      internalID: -2192044390428628104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_22
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 51
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1696c980aa2f4c6a0800000000000000
+      internalID: -6429747555875395231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_23
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 51
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48088c10d5c732680800000000000000
+      internalID: -8781038109538615164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe510a030ac1e8e70800000000000000
+      internalID: 9119257769807975919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_25
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2723d04f84a3280800000000000000
+      internalID: -9062851087099071839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_26
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0086e988fbf56fac0800000000000000
+      internalID: -3821761957541812224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_27
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6b65ac018936400800000000000000
+      internalID: 316263596727645901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_28
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7650e27a27b935ae0800000000000000
+      internalID: -1561733729034042009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6e7b861a757ac10800000000000000
+      internalID: 2064715304930895542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_30
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 48
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f0677120df46e20800000000000000
+      internalID: 3343075008841125787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_31
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 3
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9736c0eb552faedb0800000000000000
+      internalID: -4761727205916253319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_32
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 0
+        width: 24
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cf3f29ede2be080800000000000000
+      internalID: -9157173883844690846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_33
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 129
+        width: 62
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 046d352a9c256f14bbd8e53841b26f5a
+      internalID: 2032625250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_34
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 81
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51bc59ae08687cf4bab78ab1a77f9c68
+      internalID: 919401988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_35
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 97
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c77e8d80a1643f24ba1cc41fb15106b0
+      internalID: 539941866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_36
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 97
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ca42184107ce644fa933ce4fe0d9fcd
+      internalID: -322701283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedroom Asset Pack 001_37
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 80
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896178e1a57584045bc2e51cdbd40a0d
+      internalID: -302979906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 43073d916a0b62749acee296d93ec7aa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":20.0,"y":20.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Bedroom Asset Pack 001_0: -8851325020017131420
+      Bedroom Asset Pack 001_1: 7344915684708356872
+      Bedroom Asset Pack 001_10: -3627856055812674281
+      Bedroom Asset Pack 001_11: -1140957483149339286
+      Bedroom Asset Pack 001_12: 9044848469439476801
+      Bedroom Asset Pack 001_13: 2674036699512082261
+      Bedroom Asset Pack 001_14: 8670390525174581776
+      Bedroom Asset Pack 001_15: -6210650906293496722
+      Bedroom Asset Pack 001_16: -533094666990039417
+      Bedroom Asset Pack 001_17: -8809846218917802804
+      Bedroom Asset Pack 001_18: -5081438387691684232
+      Bedroom Asset Pack 001_19: -5782187735025902040
+      Bedroom Asset Pack 001_2: 2826375198340163489
+      Bedroom Asset Pack 001_20: 1353074744336405767
+      Bedroom Asset Pack 001_21: -2192044390428628104
+      Bedroom Asset Pack 001_22: -6429747555875395231
+      Bedroom Asset Pack 001_23: -8781038109538615164
+      Bedroom Asset Pack 001_24: 9119257769807975919
+      Bedroom Asset Pack 001_25: -9062851087099071839
+      Bedroom Asset Pack 001_26: -3821761957541812224
+      Bedroom Asset Pack 001_27: 316263596727645901
+      Bedroom Asset Pack 001_28: -1561733729034042009
+      Bedroom Asset Pack 001_29: 2064715304930895542
+      Bedroom Asset Pack 001_3: 8844670444696952063
+      Bedroom Asset Pack 001_30: 3343075008841125787
+      Bedroom Asset Pack 001_31: -4761727205916253319
+      Bedroom Asset Pack 001_32: -9157173883844690846
+      Bedroom Asset Pack 001_33: 2032625250
+      Bedroom Asset Pack 001_34: 919401988
+      Bedroom Asset Pack 001_35: 539941866
+      Bedroom Asset Pack 001_36: -322701283
+      Bedroom Asset Pack 001_37: -302979906
+      Bedroom Asset Pack 001_4: 5313918245053274685
+      Bedroom Asset Pack 001_5: 6040509716129853763
+      Bedroom Asset Pack 001_6: -689591199197123073
+      Bedroom Asset Pack 001_7: 8560377880043805566
+      Bedroom Asset Pack 001_8: 5730869177642071738
+      Bedroom Asset Pack 001_9: 1673781944496596955
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
